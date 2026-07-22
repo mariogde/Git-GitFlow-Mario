@@ -1,0 +1,4 @@
+Nome: Mário Gomes
+Idade: 21 anos
+Cidade: Quixadá
+Curso: Ciência da Computação
